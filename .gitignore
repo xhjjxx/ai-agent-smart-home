@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# ChromaDB 本地缓存
+.chroma_db/
+
+# TTS 音频缓存
+audio/
+
+# streamlit secrets（不要提交真实密钥）
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
