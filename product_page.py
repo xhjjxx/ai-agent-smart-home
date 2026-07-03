@@ -205,7 +205,7 @@ st.markdown("""
 col_btn1, col_btn2, col_btn3 = st.columns([1, 1, 1])
 with col_btn1:
     if st.button("🎮 启动 Demo", use_container_width=True, type="primary"):
-        st.info("请在终端执行: streamlit run app.py")
+        st.switch_page("pages/01_🤖_AI_助手.py")
 with col_btn2:
     if st.button("📂 查看源代码", use_container_width=True):
         st.info("GitHub: https://github.com/xhjjxx/ai-agent-smart-home")
